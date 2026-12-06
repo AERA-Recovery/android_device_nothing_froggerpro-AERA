@@ -3,7 +3,7 @@
 # Select the device before sourcing envsetup, as in the README build command.
 # Do not enable packaging options when another device is selected.
 case "${AERA_BUILD_DEVICE:-${TARGET_PRODUCT:-${1:-}}}" in
-    froggerpro|twrp_froggerpro|twrp_froggerpro-*)
+    FroggerPro|twrp_FroggerPro|twrp_FroggerPro-*)
         # Keep packaging labels consistent with the compiled recovery flags.
         export AERA_BUILD_STATUS=Official
         export AERA_BUILD_TYPE=Beta

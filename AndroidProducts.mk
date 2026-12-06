@@ -6,8 +6,8 @@
 #
 
 PRODUCT_MAKEFILES := \
-    twrp_froggerpro:$(LOCAL_DIR)/aera_froggerpro.mk
+    twrp_FroggerPro:$(LOCAL_DIR)/aera_FroggerPro.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_froggerpro-eng
+    twrp_FroggerPro-eng
 
