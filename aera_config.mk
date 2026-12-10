@@ -27,7 +27,7 @@ AERA_INCLUDE_RESETPROP     := true
 AERA_EXTRA_LANGUAGES       := true
 AERA_EXCLUDE_APEX          := true
 AERA_INCLUDE_FASTBOOTD     := true
-
+AERA_DEFAULT_BRIGHTNESS    := 3500
 # The card also requires the stub codec and the WCN6750 Slimbus endpoint;
 # these ASoC components are not all hard dependencies of machine_dlkm.
 # Stock also enables the external-display audio link. Load the ROM's copies.
@@ -44,7 +44,6 @@ AERA_POST_DECRYPT_MODULES := "qcom_ramdump.ko qmi_helpers.ko pdr_interface.ko qc
 # Haptics
 AERA_SUPPORT_INPUT_AIDL_HAPTICS := true
 AERA_SUPPORT_INPUT_AIDL_HAPTICS_FQNAME := "IVibrator/default"
-AERA_SUPPORT_INPUT_AIDL_HAPTICS_FIX_OFF := false
 
 # CPU Temperature
 AERA_CUSTOM_CPU_TEMP_PATH := /sys/class/thermal/thermal_zone17/temp
@@ -107,3 +106,4 @@ TARGET_RECOVERY_DEVICE_MODULES += debuggerd
 RECOVERY_BINARY_SOURCE_FILES += $(TARGET_OUT_EXECUTABLES)/debuggerd
 TARGET_RECOVERY_DEVICE_MODULES += strace
 RECOVERY_BINARY_SOURCE_FILES += $(TARGET_OUT_EXECUTABLES)/strace
+
